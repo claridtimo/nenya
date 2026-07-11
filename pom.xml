@@ -36,10 +36,18 @@
     <url>https://github.com/threerings/nenya/</url>
     <tag>HEAD</tag>
   </scm>
+  
+  <repositories>
+    <repository>
+      <id>affliction-public</id>
+      <name>affliction-public</name>
+      <url>https://mvn.afflictionid.com/repository/public-repo/</url>
+    </repository>
+  </repositories>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <narya.version>1.20-SNAPSHOT</narya.version>
+    <narya.version>1.22</narya.version>
   </properties>
 
   <modules>
