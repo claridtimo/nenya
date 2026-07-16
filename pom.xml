@@ -5,7 +5,7 @@
   <groupId>com.threerings</groupId>
   <artifactId>nenya-parent</artifactId>
   <packaging>pom</packaging>
-  <version>1.7.3-SNAPSHOT</version>
+  <version>1.7.3</version>
 
   <name>Nenya Parent</name>
   <description>Facilities for making Java games.</description>
