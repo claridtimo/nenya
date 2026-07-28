@@ -4,7 +4,7 @@
   <parent>
     <groupId>com.threerings</groupId>
     <artifactId>nenya-parent</artifactId>
-    <version>1.7.3</version>
+    <version>1.7.4</version>
   </parent>
 
   <artifactId>nenya</artifactId>
@@ -33,24 +33,6 @@
       <groupId>com.threerings</groupId>
       <artifactId>narya</artifactId>
       <version>${narya.version}</version>
-      <optional>true</optional>
-    </dependency>
-    <dependency>
-      <groupId>org.lwjgl</groupId>
-      <artifactId>lwjgl-openal</artifactId>
-      <version>3.4.1</version>
-      <optional>true</optional>
-    </dependency>
-    <dependency>
-      <groupId>javazoom</groupId>
-      <artifactId>jlayer</artifactId>
-      <version>1.0.1</version>
-      <optional>true</optional>
-    </dependency>
-    <dependency>
-      <groupId>org.jcraft</groupId>
-      <artifactId>jorbis</artifactId>
-      <version>0.0.17</version>
       <optional>true</optional>
     </dependency>
     <dependency>
